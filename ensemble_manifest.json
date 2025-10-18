@@ -1,0 +1,32 @@
+{
+  "timestamp": "2025-09-07T09:56:32.225135Z",
+  "img_size": 384,
+  "num_classes": 5,
+  "tta": true,
+  "blend_alpha": 0.5,
+  "temperature": 1.1209994554519653,
+  "thresholds": [
+    0.45000000000000007,
+    0.5,
+    0.5,
+    0.35,
+    0.45000000000000007
+  ],
+  "ckpts": {
+    "efficientnet_b3": [
+      "outputs/checkpoints/cv_fold0_efficientnet_b3_tuned.pt",
+      "outputs/checkpoints/cv_fold1_efficientnet_b3_tuned.pt",
+      "outputs/checkpoints/cv_fold2_efficientnet_b3_tuned.pt",
+      "outputs/checkpoints/cv_fold3_efficientnet_b3_tuned.pt",
+      "outputs/checkpoints/cv_fold4_efficientnet_b3_tuned.pt"
+    ],
+    "resnet50": [
+      "outputs/checkpoints/cv_fold0_resnet50_tuned.pt",
+      "outputs/checkpoints/cv_fold1_resnet50_tuned.pt",
+      "outputs/checkpoints/cv_fold2_resnet50_tuned.pt",
+      "outputs/checkpoints/cv_fold3_resnet50_tuned.pt",
+      "outputs/checkpoints/cv_fold4_resnet50_tuned.pt"
+    ]
+  },
+  "splits_csv": "outputs/splits/aptos_splits.csv"
+}
